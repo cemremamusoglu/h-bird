@@ -1,0 +1,15 @@
+node_modules/
+dist/
+backend/database/*.db
+backend/database/*.db-*
+backend/database/*.db.migration-*
+.env
+.env.*
+!.env.example
+.sunum-hazirlik/
+teslim/
+*.log
+*.key
+*.pem
+*.p12
+*.pfx

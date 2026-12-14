@@ -1,0 +1,22 @@
+{
+  "name": "h-bird-platform",
+  "version": "1.0.0",
+  "description": "H-bird Portable Health Monitoring Platform & Interactive 3D Device Simulator",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "health-monitoring",
+    "threejs",
+    "react-three-fiber",
+    "medical-simulator",
+    "iot",
+    "pulse-oximeter"
+  ],
+  "author": "Fatih Bartin, Cemre Mamusoglu, Ayca Sude",
+  "license": "ISC"
+}
